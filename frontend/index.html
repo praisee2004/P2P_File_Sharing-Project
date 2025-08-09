@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P2P File Sharing</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="animated-bg"></div>
+    <header class="main-header">
+        <div class="logo">
+            <span>P2P File Sharing</span>
+        </div>
+    </header>
+    <main>
+        <div class="container card fade-in">
+            <div id="connect-section">
+                <button id="connect-btn"><span class="btn-icon">🔗</span>Connect to DHT Server</button>
+                <span id="connect-status"></span>
+            </div>
+            <section id="upload-section" class="fade-in">
+                <h2><span class="section-icon">⬆️</span> Upload File <span class="section-underline"></span></h2>
+                <form id="upload-form">
+                    <input type="file" id="file-input" name="file" required>
+                    <button type="submit"><span class="btn-icon">📤</span>Upload</button>
+                </form>
+                <div id="upload-message"></div>
+            </section>
+            <section id="search-section" class="fade-in">
+                <h2><span class="section-icon">🔍</span> Search Network <span class="section-underline"></span></h2>
+                <form id="search-form">
+                    <input type="text" id="search-input" placeholder="Enter filename to search" required>
+                    <button type="submit"><span class="btn-icon">🔎</span>Search</button>
+                </form>
+                <div id="search-message"></div>
+                <ul id="search-results"></ul>
+            </section>
+            <section id="shared-section" class="fade-in">
+                <h2><span class="section-icon">🌐</span> Files Shared on DHT <span class="section-underline"></span></h2>
+                <ul id="shared-files-list"></ul>
+            </section>
+            <section id="files-section" class="fade-in">
+                <h2><span class="section-icon">💾</span> Available Files (Local) <span class="section-underline"></span></h2>
+                <ul id="files-list"></ul>
+            </section>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html> 
